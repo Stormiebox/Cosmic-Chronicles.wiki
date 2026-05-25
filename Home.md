@@ -1,3 +1,5 @@
+<img width="1200" height="400" alt="GitHubWiki_CC_Thumb" src="https://github.com/user-attachments/assets/aeb34f4e-26c9-4daf-ae55-18e32c63b2cc" />
+
 # Welcome to the Cosmic Chronicles Wiki
 
 Welcome to the official documentation for **Cosmic Chronicles**!
