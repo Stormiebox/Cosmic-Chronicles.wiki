@@ -1,7 +1,5 @@
 # Cosmic Chronicles - Detailed Features
 
-<img width="1200" height="400" alt="GitHubWiki_CC_Thumb" src="https://github.com/user-attachments/assets/934d83a4-41b2-4f8f-83c9-9958edc8f783" />
-
 Welcome to the **Cosmic Chronicles** official wiki! This page contains the full, detailed documentation for the narrative and lore expansion module in the **Cosmic** mod series.
 
 **Cosmic Chronicles** is designed to:
