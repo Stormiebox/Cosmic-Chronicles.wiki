@@ -1,4 +1,4 @@
-# Cosmic Chronicles: A Player's Guide to a Living Galaxy
+# 🪐 Cosmic Chronicles - Detailed Features
 
 Have you ever docked at a station and wondered what the locals are actually thinking? In the vast, procedurally generated universe of Avorion, space can sometimes feel a little quiet. **Cosmic Chronicles** was built to change that by transforming the cold math of background simulations into human stories.
 
@@ -42,7 +42,7 @@ Because of this context-awareness, the galaxy actually reacts to you and the wor
 * **If you have Bad Reputation:** Smugglers will give you tips on unbranding stolen goods, while security forces will tell you to keep your transponders clean.
 * **If the Faction is Poor:** Repair docks will complain about holding ships together with duct tape because they can't afford cohesive field generators.
 
-And the best part? It works *alongside* the vanilla game. You'll still see the classic Avorion chatter, but it is beautifully interwoven with deep, reactive world-building.
+And the best part? It works *alongside* the vanilla game. You'll still hear the classic Avorion chatter, but it is beautifully interwoven with deep, reactive world-building.
 
 ---
 
@@ -50,15 +50,17 @@ And the best part? It works *alongside* the vanilla game. You'll still see the c
 
 The Rumormonger system doesn't just stop at stations. Cosmic Chronicles extends this dynamic awareness into the dark reaches of space:
 
-### Dynamic Deep Space Events
+### 📅 Dynamic Deep Space Events
 
 When you jump into an empty sector, the mod checks the local political climate. If "War Heat" is boiling over, you might stumble into a **Derelict Graveyard**—the immediate, smoking aftermath of a massive fleet battle where you can recover doomed Black Box recordings and system upgrades that actively scale in value the closer you get to the galactic core. If tensions are rising, you might intercept a **Refugee Convoy** begging for food and medical supplies to repair their hyperdrives before a hunter fleet arrives.
 
 If you venture deep into the heart of an ancient faction's territory, your ship's computer might warn you about a colossal, cinematic **Cultural Monument**. Taking the time to approach it and read its inscriptions will earn you a massive, permanent (+1500) reputation boost with that faction.
 
+Other deep-space events include intercepting silent **Drifting Ghost Ships**, racing to destroy deeply-embedded **Rogue AI Probes** before they warp out with your sector data, or desperately attempting to extract a **Stranded Diplomat** whose military escort was annihilated.
+
 These aren't just random events; they only happen *because* of the state of the galaxy.
 
-### Your Crew Matters (Captain Synergies)
+### 🎖️ Your Crew Matters (Captain Synergies)
 
 Cosmic Chronicles also knows *who* is sitting in the captain's chair, and it actively changes how events unfold based on their class:
 
@@ -66,7 +68,7 @@ Cosmic Chronicles also knows *who* is sitting in the captain's chair, and it act
 * When rescuing a refugee convoy, a **Merchant** captain can aggressively negotiate a hefty "Hazard Pay" reward for the supplies, while a **Smuggler** might quietly skim valuable smuggled goods from their cargo holds (yielding up to 100,000 credits) during the transfer.
 * When extracting a Black Box from a graveyard, **Scavenger** and **Explorer** captains are far more skilled at decrypting the data, recovering up to 50% more credits and earning a higher chance to pull *Exceptional* rarity system upgrades.
 
-### Captain's Logs
+### 🎖️ Captain's Logs
 
 If you use the *Cosmic Overhaul* mod, you can send your captains on background missions (like Mining or Trading). When they finish, they send you an email report.
 
@@ -77,3 +79,41 @@ Cosmic Chronicles intercepts these emails and dynamically writes a **Captain's L
 ### Summary
 
 **Cosmic Chronicles** doesn't just add words to the screen. It creates a narrative ecosystem that listens to the invisible math dictating the wars and economies around you, and translates that math into living, breathing stories.
+
+
+---
+
+## 🔗 Cosmic Series Integration & Audit 3.0 Updates
+<details>
+<summary><b>Click to expand</b></summary>
+
+During the Cosmic Series Final QA Audit (v3.0+), several massive backend systems were standardized across all mods:
+
+### 🛠️ Cosmic Codex Integration
+All deep lore, stat blocks, and dynamic recipes have been fully integrated into the in-game **Cosmic Codex**. You no longer need to tab out of the game to read these features; they will natively update and unlock inside your Codex UI as you progress!
+
+### 🛠️ Network Safety & Anti-Cheat
+- **Math.Random Fix:** We systematically replaced all unstable Lua `math.random` calls with Avorion's deterministic `random():getInt()` generation sequence. This guarantees 100% synchronization on Multiplayer Dedicated Servers and prevents cascading desyncs during massive fleet spawns.
+- **Callable Validation:** UI and background scripts have been fully hardened. Malicious clients can no longer spoof "free" remote calls; the server actively verifies execution contexts before processing any requests, sealing multiple Arbitrary Code Execution (ACE) vulnerabilities.
+
+### 🛠️ Vanilla Bug Fixes
+- **Scout Mission Fix:** We patched a massive, long-standing vanilla bug where Scout Missions would completely skip and ignore Faction Headquarters sectors because the native dialogue trees were missing the template definition.
+</details>
+
+### Core Integration
+The Chronicles news network is deeply integrated into the Core 5 mods, reporting on everything from Famines to Ascendancy Sieges.
+
+## 🌌 Cosmic Vault Synergy
+- **Deep Economy Warfare:** Ambient Galactic News events (Trade Crisis & Market Boom) are no longer just cosmetic text. They natively tie into the Cosmic Vault Economy API, spiking or dropping a faction's active Famine Score.
+- **Dead Empire Filter:** Galactic News Generation natively utilizes the vault to strictly filter out destroyed empires, preventing ghost factions from broadcasting messages.
+- **Post-Boss Anomalies:** Upon destroying the infamous Bottan Dreadnought, the game natively spawns a persistent Spatial Rift anomaly for advanced exploration.
+
+## Synergy Update
+- **Corrupted Lore Nodes**: Data caches in Eclipse territory offer 2x rewards but instantly spawn a massive Ascendancy ambush.
+- **Explorer Resonance**: Ships commanded by an Explorer captain gain a +400% (range 250) interaction range on Black Boxes.
+- **Galactic Lore Broadcasts**: Finding a Legendary subsystem or massive credits in a data cache broadcasts your discovery globally via Cosmic Vault News.
+- **Famine Relief Anomalies**: Interact with emergency relief caches during severe faction famines to either steal the loot or donate it for massive reputation (+25,000) and instant famine reduction.
+
+
+## [New] Rift DLC Interoperability
+- **Classified Rift Tech:** Recovered Black Boxes now have a chance to drop highly-classified `Rift Research Data` and `Subclass Subsystems`. These contraband goods are extremely valuable on the black market.
