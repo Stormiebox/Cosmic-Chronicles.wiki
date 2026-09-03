@@ -1,4 +1,4 @@
-<img width="1200" height="400" alt="GitHubWiki_CC_Thumb2" src="https://github.com/user-attachments/assets/c6f4122e-8eb5-4a58-bee1-61650070364d" />
+<img width="1200" height="400" alt="GitHubWiki_CC_Thumb" src="https://github.com/user-attachments/assets/b05a9acf-5fef-4e15-88d8-84f94e46bdcd" />
 
 # Welcome to the Cosmic Chronicles Wiki
 
