@@ -1,128 +1,214 @@
-# 🪐 Cosmic Chronicles: Player Guide
+# 🪐 Cosmic Chronicles: Detailed Features
 
-![Version](https://img.shields.io/badge/version-3.2.3-6f42c1?style=flat-square)
+![Version](https://img.shields.io/badge/version-1.8.0-6f42c1?style=flat-square)
 ![Avorion](https://img.shields.io/badge/Avorion-2.5.13-2f81f7?style=flat-square)
 
-Have you ever docked at a station and wondered what the locals are actually thinking? In the vast, procedurally generated universe of Avorion, space can feel a little quiet. **Cosmic Chronicles** was built to change that, turning the cold math of background simulations into stories.
-
-This guide walks through what Cosmic Chronicles does and how it differs from the base game, in plain English.
+Welcome to the **Cosmic Chronicles** wiki. This page is the full technical reference for the narrative and lore expansion module in the **Cosmic** mod series.
 
 > [!TIP]
-> For exact numbers and mechanic-by-mechanic detail, see [`WIKI.md`](WIKI.md). See [`README.md`](README.md) for installation.
+> If you just want a friendly tour of what the mod does, read [`PLAYER_GUIDE.md`](PLAYER_GUIDE.md) instead. See [`README.md`](README.md) for installation.
 
-## 📜 Contents
+**Cosmic Chronicles**:
 
-- [The Vanilla Way: Static Radio Chatter](#the-vanilla-way-static-radio-chatter)
-- [The Cosmic Way: The Rumormonger](#the-cosmic-way-the-rumormonger)
-- [Beyond Stations: A Connected Universe](#beyond-stations-a-connected-universe)
-- [📰 The Galactic News Network Tab](#-the-galactic-news-network-tab)
-- [🌌 Cosmic Vault Synergy](#-cosmic-vault-synergy)
-- [Behind the Scenes](#behind-the-scenes)
+- Acts as the narrative wrapper for the background simulations running in **Cosmic War** and **Cosmic Overhaul**.
+- Provides dynamic lore through station interactions and deep-space events.
+- Reports on the state of the galaxy through the Galactic News Network.
 
 ---
 
-## The Vanilla Way: Static Radio Chatter
+## 📜 Table of Contents
 
-To understand why Cosmic Chronicles is different, start with how the base game handles background text.
-
-In vanilla Avorion, when a station spawns, the game hands it a static list of phrases. An Equipment Dock might have ten lines like *"Guns, guns, guns!"* or *"No refunds."* Every few seconds the game rolls a die, picks one at random, and displays it above the station.
-
-It has zero awareness of what's actually happening in the galaxy:
-
-- You could be at war, and the station will still yell *"Guns, guns, guns!"*
-- The faction could be bankrupt, and the station will still yell *"Guns, guns, guns!"*
-- You could be their worst enemy with a terrible reputation, and they'll cheerfully try to sell to you anyway.
-
-## The Cosmic Way: The Rumormonger
-
-Cosmic Chronicles introduces the **Rumormonger**. Instead of handing a station a static list and walking away, it actively watches the galaxy in real time.
-
-Every 35 seconds, the mod checks the state of the sector before anyone is allowed to speak:
-
-1. **Who is listening?** What's your reputation? Hero, neutral trader, or hated pirate?
-2. **What is the economy doing?** Wealthy, average, or poor?
-3. **Where are we?** Near the galactic core, or out on the lawless rim?
-4. **Is there a war?** It asks *Cosmic War* how high the political tension is right now.
-5. **Who is speaking?** Casino, shipyard, or smuggler's market?
-
-Once it has that context, it searches the shared lore database via **Cosmic Vault**, throws out anything that doesn't fit the current situation, and broadcasts a line that does. Sometimes that line is a tip that teaches you a deeper mechanic (the Trash Manager, Captain synergies) without breaking immersion.
-
-Because of this context-awareness, the galaxy reacts to you:
-
-- **High War Heat:** military outposts talk about mobilizing fleets, civilians panic about trade sanctions.
-- **Bad reputation:** smugglers tip you off on unbranding stolen goods, security forces warn you to keep your transponder clean.
-- **Poor faction:** repair docks complain about holding ships together with duct tape because they can't afford cohesive field generators.
-
-It runs alongside the vanilla game rather than replacing it. You'll still hear the classic Avorion lines, woven together with the reactive ones.
-
-## Beyond Stations: A Connected Universe
-
-The Rumormonger doesn't stop at stations. Cosmic Chronicles extends the same awareness into deep space.
-
-### Dynamic Deep Space Events
-
-Jump into an empty sector and the mod checks the local political climate. If War Heat is boiling over, you might find a **Derelict Graveyard**: the smoking aftermath of a fleet battle, with Black Box recordings and system upgrades that scale in value the closer you are to the core. A Scavenger captain recovers up to 50% more value from a Black Box, an Explorer up to 25% more, and both improve your odds of pulling a Rare or Legendary system upgrade. If the wreckage happens to sit in Eclipse territory, the reward doubles, but extracting it instantly draws an Ascendancy ambush. Black boxes can also carry `Rift Research Data` and `Subclass Subsystems`, both worth real money on the black market.
-
-If tensions are rising rather than boiling, you might intercept a **Refugee Convoy** asking for food or medical supplies to repair their hyperdrive before a hunter fleet arrives. Donating has a 25% chance of a tip-off to a hidden resource stash.
-
-Venture deep into an ancient faction's territory and your ship's computer might warn you about a colossal, cinematic **Cultural Monument**. Reading its inscription earns a permanent **+2,500 reputation** boost with that faction.
-
-You may also find **Ancient Data Caches** that yield *Encrypted Log Fragments*, tradeable at any Research Station for credits and reputation, or stumble onto an **Ancient Eclipse Anomaly** radiating extreme energy. Extracting its core can yield rare system upgrades, but handle it wrong and it detonates.
-
-Other deep-space encounters: silent **Drifting Ghost Ships**, **Rogue AI Probes** that need destroying before they warp out with your sector data, and **Stranded Diplomats** whose military escort didn't make it.
-
-### Omni-Sensor Utility
-
-Your ship's sensors got an upgrade: passive deep-space intelligence. Every jump into a sector, the Omni-Sensor scans the area and pings your chat with the coordinates of any claimable asteroids or hidden resource stashes.
-
-### Your Crew Matters (Captain Synergies)
-
-Cosmic Chronicles knows who's sitting in the captain's chair, and events change based on their class:
-
-- **Smugglers and Explorers** keep a low profile. They can extract rumors from stations even where the local faction hates you.
-- Rescuing a refugee convoy: a **Merchant** captain negotiates a flat 50,000-credit hazard pay fee; a **Smuggler** quietly skims 75,000 credits worth of valuables from the cargo during the transfer.
-- Extracting a Black Box: **Scavenger** and **Explorer** captains recover more value (up to 50% and 25% more respectively) and have better odds of a high-rarity system upgrade.
-
-### Captain's Logs
-
-If you use *Cosmic Overhaul*, you can send captains on background missions (Mining, Trading, and so on). When they finish, they mail you a report, and Cosmic Chronicles appends a narrative **Captain's Log** to the bottom of it. Send a captain into a warzone and their log reflects close calls with military patrols. Send them into the deep unknown and they might write about strange phantom signatures on their scanners.
+- [Mod Identity & Design Goals](#-mod-identity--design-goals)
+- [Architecture Summary](#-architecture-summary)
+- [Full Feature Breakdown](#-full-feature-breakdown)
+- [Cosmic Vault & Series Integration](#-cosmic-vault--series-integration)
+- [Dependencies & Compatibility](#-dependencies--compatibility)
 
 ---
 
-## 📰 The Galactic News Network Tab
+## 🎯 Mod Identity & Design Goals
 
-Open your Player Window and find the **Galactic News** tab to read everything the Rumormonger and the rest of the Cosmic series are reporting on. It's a proper newsroom:
+<details>
+<summary><b>View Mod Identity & Core Goals</b></summary>
 
-- **Category filter & search:** narrow the headline list to War & Conflict, Economy, Threats & Crises, Discoveries & Milestones, Captain Stories, or Politics, or type a keyword to search titles and article text directly.
-- **Unread tracking:** unread headlines are bolded with a `●` marker, and a running "N Unread" counter in the header tells you at a glance whether you're caught up.
-- **Breaking News:** galaxy-shaking events (a Behemoth Incursion, a major boss finally going down, an empire's total collapse) trigger an instant chat alert the moment they happen, plus a clickable red banner right in the News tab. You don't have to remember to check.
-- **Headline ages:** every story shows how long ago it broke ("5m", "2h", "3d"), so you can tell a fresh crisis from old news.
-- **Discovery News:** a new ambient story type covers uncharted signals, derelict fleets, ancient ruins, and rare stellar phenomena turning up near active factions. Pure flavor, no mechanical effect, just more reasons to read.
-- **EMPIRE HAS FALLEN:** when an AI faction is wiped out entirely, the News Network now says so, with a dedicated Breaking article naming the fallen empire. That used to be one of the biggest things that could happen in a galaxy, and nobody reported it.
-- **Cosmic War on the board:** finishing a War Bounty License or watching two AI factions actually agree to a ceasefire both show up here now too.
+**Primary focus:** injecting dynamic text, dialogue, and narrative events into the galaxy based on backend simulation state.
 
-## 🌌 Cosmic Vault Synergy
+**Core goals:**
 
-- **Deep economy warfare:** ambient News events (Trade Crisis, Market Boom) aren't just cosmetic. They tie into the Cosmic Vault Economy API, raising or lowering a faction's Famine Score.
-- **Dead Empire Filter:** News generation checks the Vault before it lets a faction speak, so destroyed empires can't broadcast messages from beyond the grave.
-- **Post-Boss Anomalies:** destroying the Bottan Dreadnought spawns a persistent Spatial Rift anomaly for advanced exploration.
-- **Famine Relief:** emergency relief caches show up during severe faction famines. Steal the contents for personal loot, or donate them for **+25,000 reputation** and an instant famine reduction.
-- **Galactic Lore Broadcasts:** find a Legendary system upgrade or a huge credit haul in a data cache, and the News Network reports your discovery to the whole galaxy.
+1. **Contextual lore.** Rumors and dialogue reflect the current state of the sector (War Heat, faction wealth, distance from the core) instead of firing at random.
+2. **Synergy.** Translate the hard math of `Cosmic Overhaul` and `Cosmic War` into stories a player can read.
+3. **Immersion.** Add background chatter, derelict logs, and civilian interactions that enrich the world without interrupting play.
+4. **Mod-friendly API.** Use `Cosmic Vault`'s dialogue registry so other mods can inject their own lore into the Chronicles ecosystem.
 
-## Behind the Scenes
+</details>
 
-A few things run quietly under the hood so the galaxy stays consistent for everyone:
+---
 
-- Every dice roll that affects gameplay uses Avorion's own deterministic randomization instead of ordinary Lua random calls, so a multiplayer server doesn't drift out of sync during a big fleet spawn.
-- Background and UI scripts check who's actually allowed to trigger them, closing off a class of exploit where a modified client could fake a "free" action.
-- All the deep lore, stat blocks, and mechanics documented here are also readable in-game from the Cosmic Codex tab, so there's no need to alt-tab to a wiki mid-session.
+## 🏗️ Architecture Summary
 
-**Cosmic Chronicles** doesn't just add words to the screen. It listens to the invisible math behind the wars and economies around you, and turns that math into stories you can actually read.
+<details>
+<summary><b>View Architecture Details</b></summary>
+
+The mod uses a centralized dialogue API (`CosmicVaultDialogue`) to register localized strings by type (`ambient`, `rumor`, `captain_log`).
+
+When an event or interaction happens, the mod builds a **Context Table** describing the current sector (`warHeat = 80`, `stationType = "shipyard"`, `economy = "wealthy"`) and asks the Vault API for a matching string. The Vault filters out any line that doesn't fit the context and returns one that does. Hard hooks are wrapped in `pcall(include)` to keep a missing soft dependency from taking down the sector script.
+
+Cosmic Chronicles ships as a hard dependency alongside Cosmic Vault, Cosmic Overhaul, and Cosmic War (see [Dependencies & Compatibility](#-dependencies--compatibility) for the exact version requirements from `modinfo.lua`). Cross-mod calls assume all three are present and do not fall back to a reduced feature set if one is missing.
+
+</details>
+
+---
+
+## ⚙️ Full Feature Breakdown
+
+<details>
+<summary><h3>The Rumormonger System</h3></summary>
+
+Adds dynamic background chatter and interactive rumor-gathering to NPC stations, backed by a registry of 60+ unique, localized lore strings.
+
+**Key mechanics:**
+
+- **Ambient chatter:** stations run a 35-second background chatter loop, broadcasting floating overhead text based on their type and the current situation (global sector cooldown 30 seconds, 50% speech probability).
+- **Interaction:** players can dock and ask "Any rumors?" for a dynamic tip.
+- **Tutorialization:** the Rumormonger occasionally teaches players a mechanic (Merchant synergies, Trash Manager filters) through gameplay rather than a tooltip.
+- **Contextual awareness:** the Rumormonger reads:
+  - **Station type:** 12+ vanilla station scripts, pre-cached in `init.lua` for performance.
+  - **War Heat:** pulled live from the Cosmic War bridge.
+  - **Faction wealth:** `wealthy` vs. `poor` economies produce different lines.
+  - **Geography:** some lines (Deep Core lore, for instance) won't spawn near the Outer Rim.
+  - **Player reputation:** stations refuse to gossip below −30,000 reputation, so hostile military outposts stay in character.
+  - **Captain synergy:** Smuggler and Explorer captains can extract rumors down to −60,000 reputation. They know how to buy a drink quietly, even in hostile ports.
+
+</details>
+
+<details>
+<summary><h3>Captain's Logs</h3></summary>
+
+Hooks directly into the Cosmic Overhaul background command simulation.
+
+**Key mechanics:**
+
+- When a captain finishes a map command (Scout, Mine, Trade, etc.) and mails the player a report, a narrative "Captain's Log" is appended to the bottom of the message.
+- **Context validation:** logs reflect the faction and sector where the operation took place. Trading in a high-War-Heat sector produces logs about military patrols and close calls with blockades.
+- Implemented as a same-path VFS override of `background/simulation/simulation.lua`, hooking `Simulation.makeCommand`'s `command.addYield`. That's the same pattern Cosmic Overhaul itself uses, so both mods' hooks compose regardless of load order.
+
+</details>
+
+<details>
+<summary><h3>Dynamic Narrative Events & Interactions</h3></summary>
+
+A global event controller (`cc_event_controller.lua`) listens for hyperspace jumps and spawns events based on the local geopolitical climate.
+
+**Available events:**
+
+1. **Refugee Convoys** *(War Heat > 40).* Civilian ships with damaged hyperdrives appear and ask for Food or Medical Supplies. Donating grants reputation and a rumor, plus a 25% chance the refugees tip off the coordinates of a hidden resource stash.
+   - **Captain synergy:** a Merchant captain negotiates a flat 50,000-credit hazard pay fee; a Smuggler quietly skims 75,000 credits worth of valuables from the convoy's cargo during the transfer.
+2. **Echoes of the Frontline (Graveyards)** *(War Heat > 80).* Players jumping into an empty sector may find a massive, persistent wreckage field: the immediate aftermath of a fleet clash between major factions.
+3. **Black Box Extraction.** Spawns via a stash script inside Derelict Graveyards. Interacting extracts the doomed captain's final audio log, a system upgrade, and credits that scale with distance to the core.
+   - **Captain synergy:** a Scavenger captain extracts up to 50% more value (1.5x); an Explorer captain extracts up to 25% more (1.25x). Both also raise the odds of the upgrade rolling Rare or even Legendary rarity.
+   - **Corrupted Lore Nodes:** if the wreckage sits in Eclipse territory, the reward doubles (2x), but extracting it instantly spawns an Ascendancy ambush.
+   - **Classified Rift Tech:** black boxes also carry a chance to yield `Rift Research Data` and `Subclass Subsystems`, both high-value contraband on the black market. Scavenger and Explorer bonuses raise these odds too.
+4. **Cinematic Monuments** *(deep inside AI territory).* Colossal, 2.5x-scaled procedural monuments. A Ship Computer broadcast warns players on entry; reading the inscription grants a permanent **+2,500 reputation** boost with the local faction.
+5. **Drifting Ghost Ship.** A faint, repeating distress signal from a derelict freighter. Boarding it triggers a narrative dialogue.
+6. **Rogue AI Probe.** A fast, evasive military probe that scales its shields and damage the closer it is to the Galactic Core. If it survives 3 minutes, it hyperspaces away with scanned sector data.
+7. **Stranded Diplomat.** A faction's diplomat is stranded after their escort is destroyed. Extract them before they're captured.
+8. **Ancient Data Caches.** Derelict data banks that yield *Encrypted Log Fragments*, tradeable at any Research Station for credits and reputation.
+9. **Ancient Eclipse Anomaly.** A volatile physical anomaly. Extracting its core yields rare system upgrades, but it can detonate if mishandled.
+
+</details>
+
+<details>
+<summary><h3>Omni-Sensor Intelligence</h3></summary>
+
+The player's ship computer gets automated deep-space scanning.
+
+**Key mechanics:**
+
+- **Auto-scan on entry:** every jump into a new sector triggers an Omni-Sensor ping for high-value targets.
+- **Actionable intelligence:** exact coordinates for claimable asteroids or hidden resource stashes print straight to chat, cutting out manual searching.
+
+</details>
+
+<details>
+<summary><h3>Galactic News Network</h3></summary>
+
+The News Board (`cc_newsboard.lua`, `cc_newsgenerator.lua`) reports on events across the whole Cosmic series through the shared `CosmicVaultNews` API, currently fed by 4+ mods publishing 30+ distinct, unnormalized category strings ("War Crime", "Trade Crisis", "Galactic Milestone", and so on). The News tab was rebuilt around that reality.
+
+**Category grouping.** Every observed category maps onto seven stable, color-coded top-level groups: War & Conflict, Economy, Threats & Crises, Discoveries & Milestones, Captain Stories, Politics, and General. A category that doesn't have an explicit mapping falls back to a keyword match, so a brand-new category from any mod still lands somewhere sensible instead of vanishing from the filter.
+
+**Filtering and search.** A category dropdown and a live search box (matching vanilla's own Encyclopedia search pattern) narrow the headline list instead of forcing a scroll through an unsorted feed. Search matches both title and article text.
+
+**Headline table.** The single-column list is now a 3-column, sortable-by-glance table (Category, Headline, Age), color-coded by group.
+
+**Unread tracking.** Session-local: unread headlines are bolded and marked with a `●`, and a header counter reads "N Unread" (or "All caught up" once you've read everything).
+
+**Breaking News.** The highest-priority articles set a `breaking` flag that `CosmicVaultNews`' schema already tolerates without any change to the shared API. Only genuinely rare, galaxy-scale events use it: a Behemoth Incursion, a one-time boss defeat, an empire's collapse. That keeps the banner meaningful instead of firing constantly. A breaking article triggers both an immediate galaxy-wide chat alert and a clickable red banner atop the News tab; clicking it jumps straight to the article.
+
+**Headline ages.** Every story shows a relative age ("5m", "2h", "3d"), computed server-side on each sync rather than sent as a raw timestamp. `Client().unpausedRuntime` and `Server().unpausedRuntime` are different clocks with different origins, so comparing them client-side would produce nonsense.
+
+**Discovery News.** A fourth ambient generator reports uncharted signals, derelict fleets, ancient ruins, and rare stellar phenomena near a random active faction's territory. Adding it meant rebalancing the odds across the four generators (War, Economy, Captain Feats, Discovery), so each now fires roughly a quarter of the time.
+
+**EMPIRE HAS FALLEN.** A lightweight tracker watches every known AI faction and detects the exact moment one transitions from active to eradicated, using the same `FactionEradicationUtility` check every generator here already relies on. The moment a tracked faction falls, it publishes a Breaking News article naming the empire. It only reports a transition it actually observed (a faction already gone before the tracker ever saw it active isn't retroactively announced), and its tracking state persists across server restarts. Previously this was one of the biggest events a galaxy can have, and it went completely unreported outside a plain chat line from a third-party dependency.
+
+**Cosmic War integration.** Fully completing a War Bounty License and AI factions actually reaching a ceasefire are both reported to the News Network now too (see Cosmic War's own changelog for the mechanics on that side).
+
+</details>
+
+---
+
+## 🌌 Cosmic Vault & Series Integration
+
+<details>
+<summary><b>View Integration Details</b></summary>
+
+### Cosmic Codex Integration
+All deep lore, stat blocks, and mechanical documentation are readable in-game from the Cosmic Codex tab, so there's no need to tab out to a wiki.
+
+### Cosmic Vault Hooks
+- **Deep Economy Integration:** ambient News events (Trade Crisis, Market Boom) tie into the `CosmicVaultEconomy` API, raising or lowering a faction's Famine Score.
+- **Dead Empire Filter:** all News generation runs through `FactionEradicationUtility` to keep destroyed empires from broadcasting.
+- **Post-Boss Anomalies:** destroying the Bottan Dreadnought invokes `CosmicVaultAnomalies` to spawn a persistent `SpatialRift`.
+- **Unified News API:** every News broadcast path goes through `CosmicVaultNews.publishArticle` for global validation, including the new `breaking` field, which is now formally part of the shared schema rather than an implicit convention this mod invented (see Cosmic Vault's own changelog).
+
+### Network Safety & Anti-Cheat
+- **Deterministic randomization:** unstable `math.random` calls have been systematically replaced with Avorion's `random():getInt()`, keeping multiplayer servers in sync during large fleet spawns.
+- **Callable validation:** background and UI scripts verify execution context server-side before processing a request, closing several remote-call exploits.
+
+### Vanilla Bug Fixes
+- **Scout Mission fix:** a long-standing vanilla bug that made Scout Missions skip Faction Headquarters sectors (a missing dialogue template) is patched.
+
+</details>
+
+---
+
+## 🔌 Dependencies & Compatibility
+
+<details>
+<summary><h3>Required Mods</h3></summary>
+
+Per `modinfo.lua`, Cosmic Chronicles hard-requires:
+
+- **Avorion**
+- **Cosmic Vault** — dialogue API and context parser.
+- **Cosmic Overhaul** — background Captain's Log hooks, dynamic economy stats, and captain-class synergy detection.
+- **Cosmic War** — War Heat data and conflict events.
+
+</details>
+
+<details>
+<summary><h3>Compatibility Notes</h3></summary>
+
+- File paths stay strictly within Avorion's VFS boundaries (`entity/`, `events/`, `player/`).
+- Engine-safe randomization (`random():getInt()`) is enforced across the mod for multiplayer sync.
+- Event controllers are uniquely prefixed (`cc_`) to avoid VFS overlap with other mods.
+- Custom stations and modded factions are supported by falling back to `generic` lore categories when a unique trait can't be identified.
+
+</details>
 
 ---
 
 <div align="center">
 
-[⬆ Back to top](https://github.com/Stormiebox/Cosmic-Chronicles/wiki/Players-Guide-The-Living-Galaxy) · [🌌 README](https://github.com/Stormiebox/Cosmic-Chronicles) · [⚙️ Wiki](https://github.com/Stormiebox/Cosmic-Chronicles/wiki/Features-and-Enhancements)
+[⬆ Back to top](https://github.com/Stormiebox/Cosmic-Chronicles/wiki/Features-and-Enhancements) · [🌌 README](https://github.com/Stormiebox/Cosmic-Chronicles) · [📘 Player Guide](https://github.com/Stormiebox/Cosmic-Chronicles/wiki/Players-Guide-The-Living-Galaxy)
 
 </div>
